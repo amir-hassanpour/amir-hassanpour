@@ -20,7 +20,7 @@ I build mobile and full-stack products with a focus on clean architecture, pract
 |---|---|---|
 | [**Star Grill**](https://github.com/amir-hassanpour/Star_Grill) | Production POS currently used at **two restaurant locations** for orders, payments, receipts, and daily sales tracking. | Java, Maven |
 | [**PerShift-mobile**](https://github.com/amir-hassanpour/PerShift-mobile) | Workforce scheduling app in development for small businesses. Managers build schedules and employees see shift updates in real time. | React Native, Expo, TypeScript, Supabase |
-| [**GitBuff**](https://github.com/Raggant5/GitBuff) | Workout planning app built by a team of 5 for CSC207. I built the workout calendar feature with Clean Architecture and synced scheduled workouts to Google Calendar. | Java, Google Calendar API, JUnit, Maven |
+| [**GitBuff**](https://github.com/Raggant5/GitBuff) | Workout planning app built by a team of 5. I built the workout calendar feature with Clean Architecture and synced scheduled workouts to Google Calendar. | Java, Google Calendar API, JUnit, Maven |
 
 ## 🧰 Tech Toolbox
 
